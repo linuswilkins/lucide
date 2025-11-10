@@ -1,0 +1,19 @@
+{
+    "$schema": "../icon.schema.json",
+    "contributors": [
+        "linuswilkins"
+    ],
+    "tags": [
+        "shape",
+        "geometry",
+        "vector",
+        "mathematics",
+        "tools"
+    ],
+    "categories": [
+        "design",
+        "shapes",
+        "mathematics",
+        "tools"
+    ]
+}
